@@ -17,18 +17,38 @@ This list may be incomplete since it only includes the papers that lie in my res
 - Yizhen Yuan, Rui Kong, Dongze Li, **Yuanchun Li\***, Yunxin Liu. "Benchmarking LLM's Capability in Reasoning over Conflicting Web References". The 64th Annual Meeting of the Association for Computational Linguistics. (ACL 2026 Main)
 <a name="ACL26b"></a>
 - Ge Chang, Jinbo Su, Jiacheng Liu, Pengfei Yang, Yuhao Shang, Huiwen Zheng, Hongli Ma, Yan Liang, **Yuanchun Li\***, Yunxin Liu. "Enhancing Agentic Textual Graph Retrieval with Synthetic Stepwise Supervision". The 64th Annual Meeting of the Association for Computational Linguistics. (ACL 2026 Main)
+<a name="NeurIPS26"></a>
+- Zimeng Zhang, Xin Zheng, Feifei Zhang, Yunxin Liu, **Yuanchun Li\***. "LogicSR: A Unified Benchmark for Logical Discovery from Data". The Fortieth Annual Conference on Neural Information Processing Systems. (NeurIPS 2026)
+<a name="ICML26"></a>
+- Yaoting Wang, Ziyi Zhang, Wenming Tu, Shaoxuan Xu, Wenjie Du, Cheng Liang, Weijun Wang, Yuanchao Li, Guangyao Li, Hao Fei, **Yuanchun Li**, Henghui Ding, Yunxin Liu. "AVI-Bench: Toward Human-like Audio-Visual Intelligence of Omni-MLLMs". The 43rd International Conference on Machine Learning. (ICML 2026)
+<a name="ICLR26a"></a>
+- Gaole Dai, Shiqi Jiang, Ting Cao, Yuqing Yang, **Yuanchun Li**, Rui Tan, Mo Li, Lili Qiu. "ProRe: A Proactive Reward System for GUI Agents via Reasoner-Actor Collaboration". International Conference on Learning Representations. (ICLR 2026)
+<a name="ICLR26b"></a>
+- Weikai Xu, Zhizheng Jiang, Yuxuan Liu, Pengzhi Gao, Wei Liu, Jian Luan, Yunxin Liu, **Yuanchun Li**, Bin Wang, Bo An. "SMAN-Bench: A Cross-System Benchmark for Mobile Agents under Single- and Multi-path, Ambiguous, and Noisy Tasks". International Conference on Learning Representations. (ICLR 2026)
+<a name="EMNLP26a"></a>
+- Hao Wen, Yifan Su, Feifei Zhang, Xinrui Wu, Yi Sun, Yunxin Liu, Yunhao Liu, Ya-Qin Zhang, **Yuanchun Li\***. "ParaThinker: Native Parallel Reasoning for Scaling LLM Test-Time Compute". Findings of the Association for Computational Linguistics: EMNLP 2026. (EMNLP 2026 Findings)
+<a name="EMNLP26b"></a>
+- Hao Wen, Xinrui Wu, Yi Sun, Feifei Zhang, Liye Chen, Jie Wang, Yifan Su, Yunxin Liu, Ya-Qin Zhang, **Yuanchun Li\***. "BudgetThinker: Empowering Budget-Aware LLM Reasoning with Control Tokens". Findings of the Association for Computational Linguistics: EMNLP 2026. (EMNLP 2026 Findings)
+<a name="MobiCom26"></a>
+- Gaole Dai, Shiqi Jiang, Ting Cao, **Yuanchun Li**, Yuqing Yang, Rui Tan, Mo Li, Lili Qiu. "V-Droid: Advancing Mobile GUI Agent Through Generative Verifiers". In Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking. (MobiCom 2026)
 <a name="MobiSys26a"></a>
 - Shizuo Tian, Hao Wen, Yuxuan Chen, Jiacheng Liu, Shanhui Zhao, Guohong Liu, Ju Ren, Yunxin Liu, **Yuanchun Li\***. "AgentProg: Empowering Long-Horizon GUI Agents with Program-guided Context Management". In Proceedings of the 24th ACM International Conference on Mobile Systems, Applications, and Services. (MobiSys 2026)
 <a name="MobiSys26b"></a>
 - Guohong Liu, Jialei Ye, Jiacheng Liu, Wei Liu, Pengzhi Gao, Jian Luan, **Yuanchun Li\***, Yunxin Liu. "Mobile GUI Agents under Real-world Threats: Are We There Yet?". In Proceedings of the 24th ACM International Conference on Mobile Systems, Applications, and Services. (MobiSys 2026)
-<a name="MobiCom26"></a>
-- Gaole Dai, Shiqi Jiang, Ting Cao, **Yuanchun Li**, Yuqing Yang, Rui Tan, Mo Li, Lili Qiu. "V-Droid: Advancing Mobile GUI Agent Through Generative Verifiers". In Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking. (MobiCom 2026)
-<a name="ICLR26a"></a>
-- Gaole Dai, Shiqi Jiang, Ting Cao, Yuqing Yang, **Yuanchun Li**, Rui Tan, Mo Li, Lili Qiu. "ProRe: A Proactive Reward System for GUI Agents via Reasoner-Actor Collaboration". International Conference on Learning Representations (ICLR 2026)
-<a name="ICLR26b"></a>
-- Weikai Xu, Zhizheng Jiang, Yuxuan Liu, Pengzhi Gao, Wei Liu, Jian Luan, Yunxin Liu, **Yuanchun Li**, Bin Wang, Bo An. "SMAN-Bench: A Cross-System Benchmark for Mobile Agents under Single- and Multi-path, Ambiguous, and Noisy Tasks". International Conference on Learning Representations (ICLR 2026)
-<a name="TMC26"></a>
-- Zhengyuan Zhang, Dong Zhao, Guanzhou Zhu, Xiangyu Li, Chunliang Li, Bingyan Liu, **Yuanchun Li**, Huadong Ma. "PFHAR: Practically Adopting Multi-Modal Foundation Model for Human Activity Recognition through Edge-cloud Collaborative Learning". IEEE Transactions on Mobile Computing (TMC 2026)
+<a name="ASE26"></a>
+- Jiacheng Liu, Guocong Lin, Jichao Yan, Huiwen Zheng, Hongli Ma, Changhao Zhou, Zhiyi Yu, **Yuanchun Li\***, Yunxin Liu, Ding Li, Tao Xie, Yao Guo. "Towards Reliable Alarm Flood Reduction in Data Center via Grammar-Guided Verifiable LLM Reasoning". In Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering. (ASE 2026)
+<a name="IMWUT26"></a>
+- Junlin Liu, Y Cai, Shuai Wang, Z Zhong, S Li, J Liu, **Yuanchun Li**, Z Zhang, X Chen, Y Guo, D Li. "GUIAuditor: Enabling Post-hoc Child Safety Forensics via Action-Guided GUI Provenance on Mobile Devices". Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies. (IMWUT 2026)
+<a name="IPDPS26"></a>
+- Xiang Wang, Yuanchun Li, Ju Ren, Lichen Pang, Shansong Yang, Yunxin Liu. "VoLLM: Smoothness-aware Serving of LLM-powered Voice Q&A via Adaptive Preemption". 2026 IEEE International Parallel and Distributed Processing Symposium. (IPDPS 2026)
+<a name="SenSys26"></a>
+- Wangsong Yin, Mengwei Xu, **Yuanchun Li**, Xuanzhe Liu. "An Efficient Context Management System for On-Device LLMaaS". In Proceedings of the 2026 ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems (SenSys 2026)
+<a name="TMC26a"></a>
+- Zhengyuan Zhang, Dong Zhao, Guanzhou Zhu, Xiangyu Li, Chunliang Li, Bingyan Liu, **Yuanchun Li**, Huadong Ma. "PFHAR: Practically Adopting Multi-Modal Foundation Model for Human Activity Recognition through Edge-cloud Collaborative Learning". IEEE Transactions on Mobile Computing. (TMC 2026)
+<a name="TMC26b"></a>
+- Weijun Wang, Liang Mi, Jinghan Chen, Tianze Yu, Ting Cao, **Yuanchun Li**, Meng Li, Haipeng Dai, Guihai Chen, Yunxin Liu. "Efficient VLM Inference System With LoRA Adapters at the Edge". IEEE Transactions on Mobile Computing. (TMC 2026)
+<a name="TC26"></a>
+- Yizhen Yuan, Rui Kong, Bolin Xian, **Yuanchun Li**, Ting Cao, Xianyuan Zhan, Ya-Qin Zhang, Yunxin Liu. "LevelKV: Hierarchical KV Cache Pruning for Efficient and Reliable LLM Inference". IEEE Transactions on Computers. (TC 2026)
 
 ## 2025
 

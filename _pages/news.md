@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+- 📢 **2026/12** -- Four papers on neurosymbolic AI, GUI agent and embodied agent accepted to **ICLR 2027**. Congratulations to Shizuo, Haodong, Mengxiao, Xinyue, Zhenjia, Hao, Li and other awesome collaborators!
+- 📢 **2026/09** -- One paper on neurosymbolic AI accepted to **NeurIPS 2026**, and one paper on omni-MLLM accepted to **ICML 2026**. Congratulations to Zimeng, Xin and Feifei!
 - 📢 **2026/04** -- Two papers accepted to **ACL 2026 Main**! Congratulations to Yizhen, Ge, Jinbo and Jiacheng!
 - 📢 **2026/04** -- Two papers accepted to **MobiSys 2026**! Congratulations to Shizuo, Guohong, and Hao!
 - 📢 **2026/04** -- One paper accepted to **MobiCom 2026**, and one paper published in **TMC 2026**! Congratulations to Gaole and Zhengyuan!

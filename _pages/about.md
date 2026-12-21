@@ -23,11 +23,12 @@ I'm recently enthusiastic about building **Mobile Agents** (AI agents on mobile 
 
 ## Recent News
 
+- 📢 **2026/12** -- Four papers on neurosymbolic AI, GUI agent and embodied agent accepted to **ICLR 2027**. Congratulations to Shizuo, Haodong, Mengxiao, Xinyue, Zhenjia, Hao, Li and other awesome collaborators!
+- 📢 **2026/09** -- One paper on neurosymbolic AI accepted to **NeurIPS 2026**, and one paper on omni-MLLM accepted to **ICML 2026**. Congratulations to Zimeng, Xin and Feifei!
 - 📢 **2026/04** -- Two papers accepted to **ACL 2026 Main**! Congratulations to Yizhen, Ge, Jinbo and Jiacheng!
 - 📢 **2026/04** -- Two papers accepted to **MobiSys 2026**! Congratulations to Shizuo, Guohong, and Hao!
 - 📢 **2026/04** -- One paper accepted to **MobiCom 2026**, and one paper published in **TMC 2026**! Congratulations to Gaole and Zhengyuan!
 - 📢 **2026/01** -- Two papers on GUI agents accepted to **ICLR 2026**! Congratulations to Gaole and Weikai!
-- 📢 **2025/09** -- One paper accepted to **EMNLP 2025**! Congratulations to Yi, Han, and Jiaqiang!
 - [**More...**](/news/)
 
 ## Summary of My Research
